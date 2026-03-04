@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/keeth/Documents/vishnu/oceanview%20(4)/oceanview/hotel/src/java/dao/ReservationRoomDAO.java</file>
+            <file>file:/C:/Users/keeth/Documents/vishnu/oceanview%20(4)/oceanview/hotel/src/java/model/User.java</file>
+            <file>file:/C:/Users/keeth/Documents/vishnu/oceanview%20(4)/oceanview/hotel/src/java/dao/RoomTypeConfigDAO.java</file>
+            <file>file:/C:/Users/keeth/Documents/vishnu/oceanview%20(4)/oceanview/hotel/src/java/dao/ExpenseDAO.java</file>
+            <file>file:/C:/Users/keeth/Documents/vishnu/oceanview%20(4)/oceanview/hotel/src/java/dao/ReservationDAO.java</file>
+            <file>file:/C:/Users/keeth/Documents/vishnu/oceanview%20(4)/oceanview/hotel/src/java/sql/schema_mysql.sql</file>
+            <file>file:/C:/Users/keeth/Documents/vishnu/oceanview%20(4)/oceanview/hotel/src/java/model/Room.java</file>
+            <file>file:/C:/Users/keeth/Documents/vishnu/oceanview%20(4)/oceanview/hotel/src/java/controller/ReservationServlet.java</file>
+            <file>file:/C:/Users/keeth/Documents/vishnu/oceanview%20(4)/oceanview/hotel/src/java/controller/AuthServlet.java</file>
+            <file>file:/C:/Users/keeth/Documents/vishnu/oceanview%20(4)/oceanview/hotel/src/java/dao/UserDAO.java</file>
+            <file>file:/C:/Users/keeth/Documents/vishnu/oceanview%20(4)/oceanview/hotel/src/java/controller/BillingServlet.java</file>
+            <file>file:/C:/Users/keeth/Documents/vishnu/oceanview%20(4)/oceanview/hotel/src/java/controller/RoomServlet.java</file>
+            <file>file:/C:/Users/keeth/Documents/vishnu/oceanview%20(4)/oceanview/hotel/src/java/service/AuthService.java</file>
+            <file>file:/C:/Users/keeth/Documents/vishnu/oceanview%20(4)/oceanview/hotel/src/java/controller/RoomTypeConfigServlet.java</file>
+            <file>file:/C:/Users/keeth/Documents/vishnu/oceanview%20(4)/oceanview/hotel/src/java/service/ExpenseService.java</file>
+            <file>file:/C:/Users/keeth/Documents/vishnu/oceanview%20(4)/oceanview/hotel/src/java/filter/CorsFilter.java</file>
+            <file>file:/C:/Users/keeth/Documents/vishnu/oceanview%20(4)/oceanview/hotel/src/java/model/RoomTypeConfig.java</file>
+            <file>file:/C:/Users/keeth/Documents/vishnu/oceanview%20(4)/oceanview/hotel/src/java/controller/ContactServlet.java</file>
+            <file>file:/C:/Users/keeth/Documents/vishnu/oceanview%20(4)/oceanview/hotel/src/java/dao/RoomDAO.java</file>
+            <file>file:/C:/Users/keeth/Documents/vishnu/oceanview%20(4)/oceanview/hotel/src/java/model/Expense.java</file>
+            <file>file:/C:/Users/keeth/Documents/vishnu/oceanview%20(4)/oceanview/hotel/src/java/pattern/RoomFactory.java</file>
+            <file>file:/C:/Users/keeth/Documents/vishnu/oceanview%20(4)/oceanview/hotel/src/java/controller/ExpenseServlet.java</file>
+            <file>file:/C:/Users/keeth/Documents/vishnu/oceanview%20(4)/oceanview/hotel/src/java/model/ReservationRoom.java</file>
+            <file>file:/C:/Users/keeth/Documents/vishnu/oceanview%20(4)/oceanview/hotel/src/java/pattern/SessionManager.java</file>
+            <file>file:/C:/Users/keeth/Documents/vishnu/oceanview%20(4)/oceanview/hotel/src/java/service/ReservationService.java</file>
+            <file>file:/C:/Users/keeth/Documents/vishnu/oceanview%20(4)/oceanview/hotel/src/java/model/Reservation.java</file>
+        </group>
+    </open-files>
+</project-private>
